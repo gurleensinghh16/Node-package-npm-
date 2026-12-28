@@ -1,13 +1,26 @@
 {
   "name": "cdocument",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Scan a folder and generate PDF documentation for the project and each file",
   "type": "module",
-  "bin": { "cdocument": "bin/cli.js" },
-  "files": ["bin", "src"],
-  "scripts": { "test": "node --test" },
-  "engines": { "node": ">=22.12" },
-  "keywords": ["documentation", "pdf", "cli"],
+  "bin": {
+    "cdocument": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "keywords": [
+    "documentation",
+    "pdf",
+    "cli"
+  ],
   "license": "MIT",
   "dependencies": {
     "@google/genai": "^3.12.0",
