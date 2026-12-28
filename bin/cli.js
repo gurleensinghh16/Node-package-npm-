@@ -36,6 +36,6 @@ try {
   await writePdf(opts.output, { title: path.basename(root), overview, items, skipped });
   console.log(`Saved ${opts.output}`);
 } catch (err) {
-  console.error(`Error: ${err.message}`);
+  console.error(`Error: ${err.message}`, err.cause?.code ?? '');
   process.exit(1);
 }
